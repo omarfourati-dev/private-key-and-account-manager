@@ -56,7 +56,7 @@ describe('Rechtstexte', () => {
     renderAt('/impressum');
     expect(screen.getByRole('heading', { level: 1, name: 'Impressum' })).toBeTruthy();
     expect(screen.getByText(/Angaben gemäß § 5 DDG/)).toBeTruthy();
-    expect(screen.getAllByText(/Am Sandberg 28/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Franz-Schubert-Straße 66/).length).toBeGreaterThan(0);
   });
 
   it('zeigt die Datenschutzerklärung ohne Anmeldung', () => {

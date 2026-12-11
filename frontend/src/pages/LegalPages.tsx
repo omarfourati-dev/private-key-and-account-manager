@@ -6,13 +6,13 @@ import LegalFooter from '../components/LegalFooter';
 
 const OPERATOR = {
   name: 'Omar Fourati',
-  street: 'Am Sandberg 28',
+  street: 'Franz-Schubert-Straße 66',
   city: '51643 Gummersbach',
   email: 'info@omarfourati.de',
   web: 'omarfourati.de',
 };
 
-const UPDATED = { de: 'Stand: 25. September 2026', en: 'Last updated: 25 September 2026' };
+const UPDATED = { de: 'Stand: 11. Dezember 2026', en: 'Last updated: 11 December 2026' };
 
 /**
  * Setzt für die Dauer der Seite `noindex` und einen eigenen Titel.
